@@ -1,0 +1,183 @@
+=== GA soft
+  10/100 images  success so far=0.60  (47s)
+  20/100 images  success so far=0.65  (93s)
+  30/100 images  success so far=0.57  (145s)
+  40/100 images  success so far=0.60  (193s)
+  50/100 images  success so far=0.60  (237s)
+  60/100 images  success so far=0.63  (271s)
+  70/100 images  success so far=0.67  (294s)
+  80/100 images  success so far=0.66  (332s)
+  90/100 images  success so far=0.68  (371s)
+  100/100 images  success so far=0.67  (410s)
+{
+  "target": "soft",
+  "n_images": 100,
+  "epsilon": 0.1,
+  "target_clean_acc_100": 0.98,
+  "attack_success_rate_on_clean_correct": 0.6632653061224489,
+  "adv_accuracy": 0.32999999999999996,
+  "params": {
+  },
+  "ga_attack_success_rate": 0.67,
+  "baseline_adv_accuracy_ga": 0.32999999999999996,
+  "ga_mean_queries_total": 2712.96,
+  "ga_mean_queries_to_first_success": 737.1940298507462,
+  "ga_median_queries_to_first_success": 288.0,
+  "ga_linf_mean_success": 0.10000001639127731,
+  "ga_l2_mean_success": 1.916395902633667,
+  "ga_runtime_s": 410.44822692871094,
+  "random_search_success_rate": 0.18,
+  "random_search_mean_queries": 4119.62
+}
+=== GP soft
+  warnings.warn("Ephemeral {name} function cannot be "
+gen	nevals	max      	avg       
+{
+  "target": "soft",
+  "target_clean_acc_100": 0.98,
+  "attack_success_rate_on_clean_correct": 0.061224489795918366,
+  "adv_accuracy": 0.92,
+  "params": {
+    "pop": 100,
+    "gens": 30,
+    "p_cx": 0.7,
+    "p_mut": 0.2,
+    "tournament_k": 3,
+    "max_height": 8,
+    "w_near": 0.1,
+    "w_size": 0.002
+  },
+  "best_program": "invert(add(edges(X), X))",
+  "program_size": 5,
+  "program_height": 3,
+  "evolve_success_rate_val50": 0.12,
+  "test_attack_success_rate": 0.08,
+  "baseline_adv_accuracy_gp": 0.92,
+  "test_linf_mean": 0.1000000387430191,
+  "test_l2_mean": 2.7606568336486816,
+  "evolution_queries": 120350,
+  "evolution_time_s": 167.44103932380676,
+  "test_queries_per_image": 1.0
+}
+=== GA hard
+  10/100 images  success so far=0.30  (48s)
+  20/100 images  success so far=0.20  (113s)
+  30/100 images  success so far=0.20  (166s)
+  40/100 images  success so far=0.23  (215s)
+  50/100 images  success so far=0.20  (267s)
+  60/100 images  success so far=0.23  (307s)
+  70/100 images  success so far=0.26  (344s)
+  80/100 images  success so far=0.28  (398s)
+  90/100 images  success so far=0.29  (452s)
+  100/100 images  success so far=0.28  (503s)
+{
+  "target": "hard",
+  "n_images": 100,
+  "epsilon": 0.1,
+  "target_clean_acc_100": 0.97,
+  "attack_success_rate_on_clean_correct": 0.25773195876288657,
+  "adv_accuracy": 0.72,
+  "params": {
+  },
+  "ga_attack_success_rate": 0.28,
+  "baseline_adv_accuracy_ga": 0.72,
+  "ga_mean_queries_total": 3534.72,
+  "ga_mean_queries_to_first_success": 118.58823529411765,
+  "ga_median_queries_to_first_success": 48.0,
+  "ga_linf_mean_success": 0.10000000894069672,
+  "ga_l2_mean_success": 1.8568661212921143,
+  "ga_runtime_s": 503.30989694595337,
+  "random_search_success_rate": 0.2,
+  "random_search_mean_queries": 4062.71
+}
+=== GP hard
+  warnings.warn("Ephemeral {name} function cannot be "
+gen	nevals	max       	avg       
+{
+  "target": "hard",
+  "target_clean_acc_100": 0.97,
+  "attack_success_rate_on_clean_correct": 0.09278350515463918,
+  "adv_accuracy": 0.89,
+  "params": {
+    "pop": 100,
+    "gens": 30,
+    "p_cx": 0.7,
+    "p_mut": 0.2,
+    "tournament_k": 3,
+    "max_height": 8,
+    "w_near": 0.1,
+    "w_size": 0.002
+  },
+  "best_program": "invert(sharpen(add(add(X, X), X)))",
+  "program_size": 7,
+  "program_height": 4,
+  "evolve_success_rate_val50": 0.12,
+  "test_attack_success_rate": 0.11,
+  "baseline_adv_accuracy_gp": 0.89,
+  "test_linf_mean": 0.1000000387430191,
+  "test_l2_mean": 2.7878551483154297,
+  "evolution_queries": 119050,
+  "evolution_time_s": 167.5014808177948,
+  "test_queries_per_image": 1.0
+}
+=== GA stack
+  10/100 images  success so far=0.60  (44s)
+  20/100 images  success so far=0.75  (80s)
+  30/100 images  success so far=0.67  (133s)
+  40/100 images  success so far=0.70  (187s)
+  50/100 images  success so far=0.72  (243s)
+  60/100 images  success so far=0.75  (274s)
+  70/100 images  success so far=0.77  (301s)
+  80/100 images  success so far=0.75  (340s)
+  90/100 images  success so far=0.73  (377s)
+  100/100 images  success so far=0.72  (416s)
+{
+  "target": "stack",
+  "n_images": 100,
+  "epsilon": 0.1,
+  "target_clean_acc_100": 1.0,
+  "attack_success_rate_on_clean_correct": 0.72,
+  "adv_accuracy": 0.28,
+  "params": {
+  },
+  "ga_attack_success_rate": 0.72,
+  "baseline_adv_accuracy_ga": 0.28,
+  "ga_mean_queries_total": 2598.72,
+  "ga_mean_queries_to_first_success": 795.3333333333334,
+  "ga_median_queries_to_first_success": 192.0,
+  "ga_linf_mean_success": 0.10000002384185791,
+  "ga_l2_mean_success": 1.8974113464355469,
+  "ga_runtime_s": 416.2867031097412,
+  "random_search_success_rate": 0.29,
+  "random_search_mean_queries": 3666.25
+}
+=== GP stack
+  warnings.warn("Ephemeral {name} function cannot be "
+gen	nevals	max       	avg       
+{
+  "target": "stack",
+  "target_clean_acc_100": 1.0,
+  "attack_success_rate_on_clean_correct": 0.09,
+  "adv_accuracy": 0.91,
+  "params": {
+    "pop": 100,
+    "gens": 30,
+    "p_cx": 0.7,
+    "p_mut": 0.2,
+    "tournament_k": 3,
+    "max_height": 8,
+    "w_near": 0.1,
+    "w_size": 0.002
+  },
+  "best_program": "blur(contrast(blur(img_max(X, contrast(edges(X), -0.95))), -0.36))",
+  "program_size": 10,
+  "program_height": 6,
+  "evolve_success_rate_val50": 0.12,
+  "test_attack_success_rate": 0.09,
+  "baseline_adv_accuracy_gp": 0.91,
+  "test_linf_mean": 0.1000000387430191,
+  "test_l2_mean": 2.661921977996826,
+  "evolution_queries": 119600,
+  "evolution_time_s": 177.2089445590973,
+  "test_queries_per_image": 1.0
+}

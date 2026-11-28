@@ -1,0 +1,27 @@
+{
+  "target": "hard",
+  "target_clean_acc_100": 0.97,
+  "attack_success_rate_on_clean_correct": 0.09278350515463918,
+  "adv_accuracy": 0.89,
+  "params": {
+    "pop": 100,
+    "gens": 30,
+    "p_cx": 0.7,
+    "p_mut": 0.2,
+    "tournament_k": 3,
+    "max_height": 8,
+    "w_near": 0.1,
+    "w_size": 0.002
+  },
+  "best_program": "invert(sharpen(add(add(X, X), X)))",
+  "program_size": 7,
+  "program_height": 4,
+  "evolve_success_rate_val50": 0.12,
+  "test_attack_success_rate": 0.11,
+  "baseline_adv_accuracy_gp": 0.89,
+  "test_linf_mean": 0.1000000387430191,
+  "test_l2_mean": 2.7878551483154297,
+  "evolution_queries": 119050,
+  "evolution_time_s": 167.5014808177948,
+  "test_queries_per_image": 1.0
+}
