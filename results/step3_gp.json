@@ -1,0 +1,23 @@
+{
+  "params": {
+    "pop": 100,
+    "gens": 30,
+    "p_cx": 0.7,
+    "p_mut": 0.2,
+    "tournament_k": 3,
+    "max_height": 8,
+    "w_near": 0.1,
+    "w_size": 0.002
+  },
+  "best_program": "invert(contrast(contrast(X, 0.9), 0.9))",
+  "program_size": 6,
+  "program_height": 3,
+  "evolve_success_rate_val50": 0.34,
+  "test_attack_success_rate": 0.37,
+  "baseline_adv_accuracy_gp": 0.63,
+  "test_linf_mean": 0.1000000387430191,
+  "test_l2_mean": 2.7846479415893555,
+  "evolution_queries": 119150,
+  "evolution_time_s": 43.04714512825012,
+  "test_queries_per_image": 1.0
+}
