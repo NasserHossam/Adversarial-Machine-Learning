@@ -1,0 +1,27 @@
+{
+  "n_images": 100,
+  "epsilon": 0.1,
+  "params": {
+    "res": 14,
+    "pop": 50,
+    "max_gens": 100,
+    "elite": 2,
+    "tournament_k": 3,
+    "p_cx": 0.7,
+    "p_mut": 0.05,
+    "sigma": 0.05,
+    "lam": 0.1,
+    "kappa": 0.05,
+    "refine_gens": 20
+  },
+  "ga_attack_success_rate": 0.84,
+  "baseline_adv_accuracy_ga": 0.16000000000000003,
+  "ga_mean_queries_total": 1890.72,
+  "ga_mean_queries_to_first_success": 377.14285714285717,
+  "ga_median_queries_to_first_success": 120.0,
+  "ga_linf_mean_success": 0.1000000387430191,
+  "ga_l2_mean_success": 1.8687570095062256,
+  "ga_runtime_s": 73.0490882396698,
+  "random_search_success_rate": 0.38,
+  "random_search_mean_queries": 3179.02
+}
