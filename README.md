@@ -4,6 +4,14 @@ Black-box adversarial attacks on a Fashion-MNIST classifier using a Genetic Algo
 and Genetic Programming (GP), and an ensemble of classifiers as a defence.
 L-infinity budget EPS = 0.1, seed 42, CPU only.
 
+**Report:** [REPORT.md](REPORT.md) (also as Word: [REPORT.docx](REPORT.docx), rebuilt with `python tools/build_report_docx.py`).
+
+| Result (100 fixed test images) | Baseline CNN | Soft-vote ensemble |
+|---|---|---|
+| Clean test accuracy (10k) | 90.8% | 91.5% |
+| GA attack success | 84% | 66% |
+| GP attack success | 37% | 6% |
+
 ## Setup
 ```
 pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
