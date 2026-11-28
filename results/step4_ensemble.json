@@ -1,0 +1,58 @@
+{
+  "baseline": {
+    "clean_test_acc_10k": 0.9084,
+    "clean_acc_100": 1.0,
+    "ga_adv_acc": 0.16,
+    "ga_attack_success": 0.84,
+    "gp_adv_acc": 0.63,
+    "gp_attack_success": 0.37
+  },
+  "wide_cnn": {
+    "clean_test_acc_10k": 0.9169,
+    "clean_acc_100": 0.98,
+    "ga_adv_acc": 0.89,
+    "ga_attack_success": 0.09183673469387756,
+    "gp_adv_acc": 0.96,
+    "gp_attack_success": 0.030612244897959183
+  },
+  "mlp": {
+    "clean_test_acc_10k": 0.8861,
+    "clean_acc_100": 0.96,
+    "ga_adv_acc": 0.84,
+    "ga_attack_success": 0.125,
+    "gp_adv_acc": 0.55,
+    "gp_attack_success": 0.4270833333333333
+  },
+  "noisy_cnn": {
+    "clean_test_acc_10k": 0.8755,
+    "clean_acc_100": 0.95,
+    "ga_adv_acc": 0.89,
+    "ga_attack_success": 0.06315789473684211,
+    "gp_adv_acc": 0.91,
+    "gp_attack_success": 0.05263157894736842
+  },
+  "ensemble_soft": {
+    "clean_test_acc_10k": 0.9146,
+    "clean_acc_100": 0.98,
+    "ga_adv_acc": 0.92,
+    "ga_attack_success": 0.061224489795918366,
+    "gp_adv_acc": 0.88,
+    "gp_attack_success": 0.10204081632653061
+  },
+  "ensemble_hard": {
+    "clean_test_acc_10k": 0.9136,
+    "clean_acc_100": 0.97,
+    "ga_adv_acc": 0.92,
+    "ga_attack_success": 0.05154639175257732,
+    "gp_adv_acc": 0.89,
+    "gp_attack_success": 0.09278350515463918
+  },
+  "ensemble_stack": {
+    "clean_test_acc_10k": 0.9215,
+    "clean_acc_100": 1.0,
+    "ga_adv_acc": 0.9,
+    "ga_attack_success": 0.1,
+    "gp_adv_acc": 0.91,
+    "gp_attack_success": 0.09
+  }
+}
