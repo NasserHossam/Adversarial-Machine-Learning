@@ -267,9 +267,9 @@ Ensembling four diverse models raised clean accuracy to 92.2% and made both atta
 4. M. Alzantot et al. GenAttack: practical black-box attacks with gradient-free optimization. GECCO 2019. [arXiv:1805.11090](https://arxiv.org/abs/1805.11090)
 5. J. Su, D. V. Vargas, K. Sakurai. One pixel attack for fooling deep neural networks. IEEE TEVC 2019. [arXiv:1710.08864](https://arxiv.org/abs/1710.08864)
 6. M. Andriushchenko et al. Square Attack: a query-efficient black-box adversarial attack via random search. ECCV 2020. [arXiv:1912.00049](https://arxiv.org/abs/1912.00049)
-7. N. Papernot, P. McDaniel, I. Goodfellow. Transferability in machine learning. 2016. [arXiv:1605.07277](https://arxiv.org/abs/1605.07277)
+7. N. Papernot, P. McDaniel, I. Goodfellow. Transferability in machine learning: from phenomena to black-box attacks using adversarial samples. 2016. [arXiv:1605.07277](https://arxiv.org/abs/1605.07277)
 8. F. Tramèr et al. Ensemble adversarial training: attacks and defenses. ICLR 2018. [arXiv:1705.07204](https://arxiv.org/abs/1705.07204)
 9. A. Athalye, N. Carlini, D. Wagner. Obfuscated gradients give a false sense of security. ICML 2018. [arXiv:1802.00420](https://arxiv.org/abs/1802.00420)
 10. J. R. Koza. Genetic Programming: On the Programming of Computers by Means of Natural Selection. MIT Press, 1992.
-11. F.-A. Fortin et al. DEAP: evolutionary algorithms made easy. JMLR 13:2171–2175, 2012.
+11. F.-A. Fortin, F.-M. De Rainville, M.-A. Gardner, M. Parizeau, C. Gagné. DEAP: evolutionary algorithms made easy. Journal of Machine Learning Research 13(70):2171–2175, 2012. [jmlr.org](https://jmlr.org/papers/v13/fortin12a.html)
 12. A. Paszke et al. PyTorch: an imperative style, high-performance deep learning library. NeurIPS 2019. [arXiv:1912.01703](https://arxiv.org/abs/1912.01703)
