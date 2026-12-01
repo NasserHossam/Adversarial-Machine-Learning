@@ -13,6 +13,7 @@ import matplotlib.pyplot as plt
 from docx import Document
 from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.oxml import OxmlElement
 from docx.shared import Inches, Pt, RGBColor
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -45,19 +46,26 @@ def add_formula(doc, tex, n):
     path = TMP / f"eq{n}.png"
     fig.savefig(path, dpi=200, bbox_inches="tight", pad_inches=0.05, transparent=True)
     plt.close(fig)
+    # Same scale for every formula (font size stays equal), but never wider than the text column
+    width_in = min(plt.imread(path).shape[1] / 200 * 0.8, 6.0)
     p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p.add_run().add_picture(str(path), height=Inches(0.42))
+    p.add_run().add_picture(str(path), width=Inches(width_in))
 
 
 def add_table(doc, rows):
     cells = [[c.strip() for c in re.split(r"(?<!\\)\|", r.strip().strip("|"))] for r in rows
              if not re.match(r"^\|\s*-", r.strip())]
+    if doc.paragraphs:  # keep the table's title line on the same page as the table
+        doc.paragraphs[-1].paragraph_format.keep_with_next = True
     t = doc.add_table(rows=len(cells), cols=len(cells[0]))
     t.style = "Light Grid Accent 1"; t.alignment = WD_TABLE_ALIGNMENT.CENTER
     for i, row in enumerate(cells):
+        tr_pr = t.rows[i]._tr.get_or_add_trPr()  # a row never breaks across pages
+        tr_pr.append(OxmlElement("w:cantSplit"))
         for j, val in enumerate(row):
             p = t.cell(i, j).paragraphs[0]
             add_inline(p, val, bold=(i == 0))
+            p.paragraph_format.keep_with_next = i < len(cells) - 1  # whole table on one page
             for r in p.runs:
                 r.font.size = Pt(9)
     doc.add_paragraph()
